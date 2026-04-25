@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>verSOnoro | Poesía con voz</title>
+    <meta
+      name="description"
+      content="verSOnoro: poemas escritos vinculados a audios recitados por sus autores."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="tagline">Poesía de tinta, voz y piel</p>
+      <h1>ver<span>SO</span>noro</h1>
+      <p class="intro">
+        Un espacio para poemas escritos y su latido en audio: cada texto puede vivir en papel y en la voz de quien lo creó.
+      </p>
+      <a class="cta" href="#poemas">Escuchar poemas</a>
+    </header>
+
+    <main>
+      <section class="ink-gallery" aria-label="Ilustraciones old school">
+        <article class="ink-card skull">
+          <h2>Calaveras</h2>
+          <p>Trazos clásicos y contraste fuerte.</p>
+        </article>
+        <article class="ink-card snake">
+          <h2>Serpientes</h2>
+          <p>Curvas y símbolos de transformación.</p>
+        </article>
+        <article class="ink-card dagger">
+          <h2>Dagas & Rosas</h2>
+          <p>Estética tattoo old school.</p>
+        </article>
+      </section>
+
+      <section id="poemas" class="poem-section">
+        <div class="section-header">
+          <h2>Poemas sonoros</h2>
+          <p>
+            Estructura preparada para alojar textos y audios del autor. Añade nuevas piezas duplicando una <code>.poem-card</code>.
+          </p>
+        </div>
+
+        <article class="poem-card">
+          <h3>Ceniza Dorada</h3>
+          <p class="author">Autor: Nombre del autor</p>
+          <div class="poem-text">
+            <p>En la boca de la noche arde un hilo de metal,</p>
+            <p>y en su filo se mece la memoria del final.</p>
+            <p>Yo le digo nombre al humo, tú le dices claridad,</p>
+            <p>y la calle nos tatúa su pequeña eternidad.</p>
+          </div>
+          <div class="audio-block">
+            <label for="poema-1-audio">Recitado del autor</label>
+            <audio id="poema-1-audio" controls preload="none">
+              <source src="audio/ceniza-dorada.mp3" type="audio/mpeg" />
+              Tu navegador no soporta audio HTML5.
+            </audio>
+          </div>
+        </article>
+
+        <article class="poem-card">
+          <h3>Serpiente de Tinta</h3>
+          <p class="author">Autor: Nombre del autor</p>
+          <div class="poem-text">
+            <p>Una serpiente negra cruza lenta el corazón,</p>
+            <p>deja escamas de palabras en cada respiración.</p>
+            <p>Lo que duele se hace ritmo, lo que calla se hace voz,</p>
+            <p>y en la piel de cada verso vuelve a nacer el sol.</p>
+          </div>
+          <div class="audio-block">
+            <label for="poema-2-audio">Recitado del autor</label>
+            <audio id="poema-2-audio" controls preload="none">
+              <source src="audio/serpiente-de-tinta.mp3" type="audio/mpeg" />
+              Tu navegador no soporta audio HTML5.
+            </audio>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>verSOnoro · Poesía escrita y recitada</p>
+    </footer>
+  </body>
+</html>
