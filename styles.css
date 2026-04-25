@@ -1,0 +1,167 @@
+:root {
+  --bg: #050505;
+  --text: #f4f4f4;
+  --gold: #d4af37;
+  --gold-soft: #f2d67a;
+  --card: #101010;
+  --line: #2d2d2d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  background: radial-gradient(circle at top, #121212 0%, var(--bg) 45%, #000 100%);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 70vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 0.6rem;
+  padding: 2.5rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.85)),
+    repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.07) 0 2px, transparent 2px 8px);
+}
+
+.tagline {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--gold-soft);
+  font-size: 0.8rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  letter-spacing: 0.05em;
+}
+
+h1 span,
+h2,
+h3,
+.author,
+.cta,
+label {
+  color: var(--gold);
+}
+
+.intro {
+  max-width: 52ch;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+.cta {
+  justify-self: center;
+  text-decoration: none;
+  border: 1px solid var(--gold);
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  transition: 0.2s ease;
+}
+
+.cta:hover,
+.cta:focus {
+  background: var(--gold);
+  color: #111;
+}
+
+main {
+  width: min(1100px, 92vw);
+  margin: 2rem auto 4rem;
+}
+
+.ink-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.ink-card {
+  border: 1px solid var(--line);
+  padding: 1.1rem;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #171717, #0e0e0e);
+}
+
+.ink-card::before {
+  display: block;
+  font-size: 2.2rem;
+  margin-bottom: 0.2rem;
+}
+
+.skull::before {
+  content: "☠";
+}
+
+.snake::before {
+  content: "🐍";
+}
+
+.dagger::before {
+  content: "🗡";
+}
+
+.section-header {
+  margin: 1rem 0 1.5rem;
+}
+
+.poem-section code {
+  background: #1d1d1d;
+  color: var(--gold-soft);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+.poem-card {
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold);
+  background: var(--card);
+  padding: 1.2rem;
+  margin-bottom: 1.2rem;
+  border-radius: 8px;
+}
+
+.poem-card h3 {
+  margin: 0;
+}
+
+.author {
+  margin-top: 0.2rem;
+  font-size: 0.95rem;
+}
+
+.poem-text {
+  margin: 1rem 0;
+}
+
+.poem-text p {
+  margin: 0.15rem 0;
+}
+
+.audio-block {
+  display: grid;
+  gap: 0.4rem;
+}
+
+audio {
+  width: 100%;
+  filter: hue-rotate(15deg) saturate(0.85);
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 1rem;
+  text-align: center;
+  color: #b7b7b7;
+}
